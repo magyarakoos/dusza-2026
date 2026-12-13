@@ -1,6 +1,7 @@
 [package]
-name = "robosim-core"
+name = "robosim-robot"
 version.workspace = true
 edition.workspace = true
+repository.workspace = true
 
 [dependencies]
