@@ -2537,7 +2537,15 @@ dependencies = [
 ]
 
 [[package]]
-name = "robosim-core"
+name = "robosim-cave"
+version = "0.1.0"
+
+[[package]]
+name = "robosim-lang"
+version = "0.1.0"
+
+[[package]]
+name = "robosim-robot"
 version = "0.1.0"
 
 [[package]]
